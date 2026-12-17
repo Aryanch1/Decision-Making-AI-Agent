@@ -1,0 +1,118 @@
+{
+  "title": "Take the contract role or keep building products?",
+  "question": "Should I take a 6 month contract role, keep building my own products, or do nothing for now?",
+  "goal": "Grow income and career proof over the next 12 months without burning out",
+  "constraints": [
+    "Keep evenings free for family",
+    "No relocation"
+  ],
+  "owner": "Aryan",
+  "criteria": [
+    {
+      "name": "Impact on goal",
+      "weight": 30
+    },
+    {
+      "name": "Cost efficiency",
+      "weight": 20
+    },
+    {
+      "name": "Speed",
+      "weight": 15
+    },
+    {
+      "name": "Risk safety",
+      "weight": 20
+    },
+    {
+      "name": "Reversibility",
+      "weight": 15
+    }
+  ],
+  "options": [
+    {
+      "name": "Take the contract role",
+      "cost": 20,
+      "benefit": 90,
+      "downside": 30,
+      "probability": 0.8,
+      "risk": 4,
+      "effortHours": 960,
+      "reversible": true,
+      "pros": [
+        "Steady income",
+        "Strong resume proof"
+      ],
+      "cons": [
+        "Less product time"
+      ],
+      "scores": {
+        "Impact on goal": 8,
+        "Cost efficiency": 7,
+        "Speed": 6,
+        "Risk safety": 8,
+        "Reversibility": 7
+      }
+    },
+    {
+      "name": "Build products full time",
+      "cost": 45,
+      "benefit": 140,
+      "downside": 60,
+      "probability": 0.45,
+      "risk": 8,
+      "effortHours": 1200,
+      "reversible": true,
+      "pros": [
+        "Full ownership",
+        "Uncapped upside"
+      ],
+      "cons": [
+        "Income uncertain"
+      ],
+      "scores": {
+        "Impact on goal": 9,
+        "Cost efficiency": 5,
+        "Speed": 5,
+        "Risk safety": 4,
+        "Reversibility": 8
+      }
+    },
+    {
+      "name": "Do nothing for now",
+      "isDoNothing": true,
+      "cost": 5,
+      "benefit": 15,
+      "downside": 10,
+      "probability": 0.9,
+      "risk": 3,
+      "effortHours": 0,
+      "reversible": true,
+      "pros": [
+        "No commitment"
+      ],
+      "cons": [
+        "Momentum stalls"
+      ],
+      "scores": {
+        "Impact on goal": 3,
+        "Cost efficiency": 8,
+        "Speed": 9,
+        "Risk safety": 9,
+        "Reversibility": 10
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "text": "The contract allows side projects",
+      "confidence": 70,
+      "evidence": "Recruiter confirmed in writing"
+    },
+    {
+      "text": "Products can reach steady revenue in 6 months",
+      "confidence": 40,
+      "evidence": ""
+    }
+  ]
+}
