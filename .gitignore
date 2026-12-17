@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.expo/
+.env
+.env.*
+*.log
+__pycache__/
+*.pyc
+android/
+ios/
